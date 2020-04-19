@@ -1,1 +1,1 @@
-Welcome to the rasp-cms wiki!
+- [Changelog](https://github.com/R0ot16/rasp-cms/wiki/Changelog)
